@@ -1,9 +1,8 @@
-# Goatie
+# Goatie Mod Manager
 
-Modding for HIGH HORNS.
+Modding tool for high hotnss
 
-**Goatie Mod Manager** sets the game up for mods and lets you add, remove and turn mods on and off. No installing
-anything else, it finds the game through Steam and does the rest.
+**GMM** sets tge game up for mods and then lets you add/remove them also modded lobbys
 
 **Goatie Core (GGM)** comes with it and adds:
 
