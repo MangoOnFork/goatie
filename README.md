@@ -44,6 +44,10 @@ Needs the .NET SDK and HIGH HORNS installed (the projects reference the game's D
 Goatie Core gets bundled into the manager's exe, so build it first. `"Goatie Mod Manager.exe" --selftest out.txt`
 runs the manager's checks against a fake game folder.
 
+## License
+
+MIT, see LICENSE. The bundled BepInEx files keep their own licenses (THIRD_PARTY_NOTICES.txt).
+
 ## Credits
 
 Uses [BepInEx](https://github.com/BepInEx/BepInEx) (LGPL-2.1) to load mods, see THIRD_PARTY_NOTICES.txt.
