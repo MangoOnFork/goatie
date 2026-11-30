@@ -9,3 +9,7 @@ dist/
 GoatieModManager/sdk/Goatie Mountain SDK.zip
 GoatieModManager/MAKING_MOUNTAINS.md
 GoatieModManager/sdk/MAKING_MOUNTAINS.md
+
+# notes and docs stay local, only the README goes on GitHub
+*.md
+!/README.md
