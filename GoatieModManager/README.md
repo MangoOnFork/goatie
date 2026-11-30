@@ -8,7 +8,7 @@ and toggle mods and spawnables.
 Build:
 
     cd ..\GoatieCore && dotnet build -c Release
-    cd ..\HornsModManager && dotnet build -c Release
+    cd ..\GoatieModManager && dotnet build -c Release
 
 GoatieCore.dll gets embedded into the exe, so build that first.
 
