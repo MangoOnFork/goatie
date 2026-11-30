@@ -1,0 +1,16 @@
+Goatie Mod Manager bundles BepInEx so it can set up modding without downloading anything.
+
+BepInEx 5.4.23.4 (Unity Mono, x64)
+  https://github.com/BepInEx/BepInEx
+  License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+  Source code and full license text: https://github.com/BepInEx/BepInEx
+
+BepInEx itself includes:
+  HarmonyX       https://github.com/BepInEx/HarmonyX        (MIT)
+  MonoMod        https://github.com/MonoMod/MonoMod          (MIT)
+  Mono.Cecil     https://github.com/jbevain/cecil            (MIT)
+  Unity Doorstop https://github.com/NeighTools/UnityDoorstop (LGPL-2.1)
+
+The files are unmodified copies of the official release. You can replace them with any official BepInEx 5 x64 build.
+
+Goatie Mod Manager is not made by or affiliated with the developers of HIGH HORNS.

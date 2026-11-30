@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+
+# custom mountains are coming soon (see FOR NOW.md)
+GoatieModManager/sdk/Goatie Mountain SDK.zip
+GoatieModManager/MAKING_MOUNTAINS.md
+GoatieModManager/sdk/MAKING_MOUNTAINS.md
